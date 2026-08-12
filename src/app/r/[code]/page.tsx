@@ -6,9 +6,9 @@ import { toast } from "sonner";
 import Image from "next/image";
 import { siteConfig } from "@/config/site";
 
-const INSTAGRAM_URL = siteConfig.social.instagramUrl.split("?")[0];
-const CHALLENGE_POST_URL = siteConfig.social.challengePostUrl;
-const CHALLENGE_POST_COMMENT_URL = siteConfig.social.challengePostUrl;
+const INSTAGRAM_URL = "https://www.instagram.com/hearttbycharming_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==";
+const CHALLENGE_POST_URL = "https://www.instagram.com/p/Db7kEOlMNqi/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==";
+const CHALLENGE_POST_COMMENT_URL = "https://www.instagram.com/p/Db7kEOlMNqi/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==";
 const FACEBOOK_URL = siteConfig.social.facebookUrl;
 const TIKTOK_URL = siteConfig.social.tiktokUrl;
 
