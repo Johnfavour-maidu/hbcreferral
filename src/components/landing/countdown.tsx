@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
-const END_DATE = new Date("2026-08-31T23:59:59");
+const END_DATE = new Date("2026-09-30T23:59:59");
 
 function getTimeLeft() {
   const now = new Date();
